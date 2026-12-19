@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abhinav Singh Yadav</h1>
-<h3 align="center">A B.Tech student with majors in CSE</h3>
+<h3 align="center">Building Web Applications & Exploring New Technologies</h3>
 <img align="right" alt="Coding" width="400" src=https://media2.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif?cid=6c09b952luvt4aw18fqimu5zjswpymnhr3y7figfjepbx2xf&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s>
 
 - 👀 I’m interested in learning new technologies and try out new and amazing stuffs
